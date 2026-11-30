@@ -2,9 +2,9 @@
   "schemaVersion": "1.0.0",
   "campus": {
     "id": "demo-campus-01",
-    "name": "Demonstration Campus",
-    "displayName": "CampusNav Demo Campus",
-    "description": "Fictional campus used for verification. Not affiliated with any university.",
+    "name": "Central University of Jammu",
+    "displayName": "Central University of Jammu — Demo Layout",
+    "description": "Official CUJ directory entries from cujammu.ac.in are used for university, office and facility names. The walkable map, coordinates, rooms, timings, notices and events are clearly labelled synthetic demonstration values, not surveyed or institutionally published campus data. Address: Bagla (Rahya Suchani), Samba, Jammu & Kashmir 181143.",
     "timezone": "Asia/Kolkata",
     "bounds": {
       "minLat": 32.688,
@@ -12,10 +12,10 @@
       "minLng": 75.857,
       "maxLng": 75.864
     },
-    "mapVersion": "2026.11.29-1",
-    "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+    "mapVersion": "2026.11.30-cuj-demo-1",
+    "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published).",
     "verified": false,
-    "lastUpdated": "2026-11-29T00:00:00Z"
+    "lastUpdated": "2026-11-30T00:00:00Z"
   },
   "nodes": [
     {
@@ -30,7 +30,8 @@
       "tags": [
         "landmark",
         "public-transport"
-      ]
+      ],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-west-path-1",
@@ -41,7 +42,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-west-path-2",
@@ -52,7 +54,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-north-junction",
@@ -63,7 +66,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-central-junction",
@@ -74,7 +78,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": false,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-east-junction",
@@ -85,7 +90,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-south-junction",
@@ -96,7 +102,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-parking",
@@ -107,7 +114,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-east-gate",
@@ -118,7 +126,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-bus-stop-main",
@@ -129,7 +138,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-bus-stop-acad",
@@ -140,7 +150,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-sports-ground",
@@ -151,7 +162,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-auditorium-entrance",
@@ -162,7 +174,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-auditorium-foyer",
@@ -173,7 +186,8 @@
       "floor": 0,
       "buildingId": "b-auditorium",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-medical-centre",
@@ -184,7 +198,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-hostel-gate",
@@ -195,7 +210,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-hostel-block-a",
@@ -206,7 +222,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-water-point",
@@ -217,7 +234,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-washroom",
@@ -228,7 +246,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-accessible-washroom",
@@ -241,7 +260,8 @@
       "accessible": true,
       "tags": [
         "accessible"
-      ]
+      ],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-print-shop",
@@ -252,7 +272,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-wifi-point",
@@ -263,7 +284,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-admin-entrance",
@@ -274,7 +296,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-admin-ramp",
@@ -287,7 +310,8 @@
       "accessible": true,
       "tags": [
         "accessible"
-      ]
+      ],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-admin-lobby",
@@ -298,7 +322,8 @@
       "floor": 0,
       "buildingId": "b-admin",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-registrar-office",
@@ -309,7 +334,8 @@
       "floor": 0,
       "buildingId": "b-admin",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-admission-office",
@@ -320,7 +346,8 @@
       "floor": 0,
       "buildingId": "b-admin",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-scholarship-office",
@@ -331,7 +358,8 @@
       "floor": 0,
       "buildingId": "b-admin",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-exam-office",
@@ -342,7 +370,8 @@
       "floor": 0,
       "buildingId": "b-admin",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-acad-a-entrance",
@@ -353,7 +382,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-acad-a-lobby",
@@ -364,7 +394,8 @@
       "floor": 0,
       "buildingId": "b-acad-a",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-room-a101",
@@ -375,7 +406,8 @@
       "floor": 0,
       "buildingId": "b-acad-a",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-room-a204",
@@ -386,7 +418,8 @@
       "floor": 1,
       "buildingId": "b-acad-a",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-elevator-a",
@@ -397,7 +430,8 @@
       "floor": 0,
       "buildingId": "b-acad-a",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-elevator-a-1",
@@ -408,7 +442,8 @@
       "floor": 1,
       "buildingId": "b-acad-a",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-stairs-a",
@@ -419,7 +454,8 @@
       "floor": 0,
       "buildingId": "b-acad-a",
       "accessible": false,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-stairs-a-1",
@@ -430,7 +466,8 @@
       "floor": 1,
       "buildingId": "b-acad-a",
       "accessible": false,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-acad-b-entrance",
@@ -441,7 +478,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-acad-b-lobby",
@@ -452,7 +490,8 @@
       "floor": 0,
       "buildingId": "b-acad-b",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-room-b301",
@@ -463,7 +502,8 @@
       "floor": 2,
       "buildingId": "b-acad-b",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-cse-office",
@@ -474,7 +514,8 @@
       "floor": 0,
       "buildingId": "b-acad-b",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-it-support",
@@ -485,7 +526,8 @@
       "floor": 0,
       "buildingId": "b-acad-b",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-library-entrance",
@@ -498,7 +540,8 @@
       "accessible": true,
       "tags": [
         "accessible"
-      ]
+      ],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-library-lobby",
@@ -509,7 +552,8 @@
       "floor": 0,
       "buildingId": "b-library",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-library-reading",
@@ -520,7 +564,8 @@
       "floor": 0,
       "buildingId": "b-library",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-cafeteria-entrance",
@@ -531,7 +576,8 @@
       "floor": 0,
       "buildingId": null,
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     },
     {
       "id": "n-cafeteria-hall",
@@ -542,7 +588,8 @@
       "floor": 0,
       "buildingId": "b-cafeteria",
       "accessible": true,
-      "tags": []
+      "tags": [],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Node position illustrative."
     }
   ],
   "edges": [
@@ -1363,8 +1410,8 @@
       "floors": [
         0
       ],
-      "description": "Synthetic demonstration building.",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "description": "CUJ facility category from the official public directory; exact building placement and rooms in this app are schematic demonstration values.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Building placement illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1378,8 +1425,8 @@
         0,
         1
       ],
-      "description": "Synthetic demonstration building.",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "description": "CUJ facility category from the official public directory; exact building placement and rooms in this app are schematic demonstration values.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Building placement illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1393,8 +1440,8 @@
         0,
         2
       ],
-      "description": "Synthetic demonstration building.",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "description": "CUJ facility category from the official public directory; exact building placement and rooms in this app are schematic demonstration values.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Building placement illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1407,8 +1454,8 @@
       "floors": [
         0
       ],
-      "description": "Synthetic demonstration building.",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "description": "CUJ facility category from the official public directory; exact building placement and rooms in this app are schematic demonstration values.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Building placement illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1421,8 +1468,8 @@
       "floors": [
         0
       ],
-      "description": "Synthetic demonstration building.",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "description": "CUJ facility category from the official public directory; exact building placement and rooms in this app are schematic demonstration values.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Building placement illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1435,8 +1482,8 @@
       "floors": [
         0
       ],
-      "description": "Synthetic demonstration building.",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "description": "CUJ facility category from the official public directory; exact building placement and rooms in this app are schematic demonstration values.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Building placement illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     }
@@ -1448,8 +1495,8 @@
       "buildingId": "b-admin",
       "nodeId": "n-admission-office",
       "floor": 0,
-      "description": "Admission counter, ground floor",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "description": "Admission counter, ground floor Room placement is illustrative, not officially published.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Room placement illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1459,8 +1506,8 @@
       "buildingId": "b-admin",
       "nodeId": "n-registrar-office",
       "floor": 0,
-      "description": "Ground floor, west corridor",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "description": "Ground floor, west corridor Room placement is illustrative, not officially published.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Room placement illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1470,8 +1517,8 @@
       "buildingId": "b-admin",
       "nodeId": "n-scholarship-office",
       "floor": 0,
-      "description": "Ground floor, east corridor",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "description": "Ground floor, east corridor Room placement is illustrative, not officially published.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Room placement illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1481,8 +1528,8 @@
       "buildingId": "b-admin",
       "nodeId": "n-exam-office",
       "floor": 0,
-      "description": "Ground floor, north corridor",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "description": "Ground floor, north corridor Room placement is illustrative, not officially published.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Room placement illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1492,8 +1539,8 @@
       "buildingId": "b-acad-a",
       "nodeId": "n-room-a101",
       "floor": 0,
-      "description": "Ground floor, first room after lobby",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "description": "Ground floor, first room after lobby Room placement is illustrative, not officially published.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Room placement illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1503,8 +1550,8 @@
       "buildingId": "b-acad-a",
       "nodeId": "n-room-a204",
       "floor": 1,
-      "description": "First floor, reached by elevator or stairs",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "description": "First floor, reached by elevator or stairs Room placement is illustrative, not officially published.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Room placement illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1514,8 +1561,8 @@
       "buildingId": "b-acad-b",
       "nodeId": "n-room-b301",
       "floor": 2,
-      "description": "Second floor, reached by stairwell",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "description": "Second floor, reached by stairwell Room placement is illustrative, not officially published.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Room placement illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1525,8 +1572,8 @@
       "buildingId": "b-acad-b",
       "nodeId": "n-cse-office",
       "floor": 0,
-      "description": "Ground floor, faculty wing",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "description": "Ground floor, faculty wing Room placement is illustrative, not officially published.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Room placement illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     }
@@ -1539,8 +1586,8 @@
       "nodeId": "n-library-entrance",
       "hours": "08:00–20:00",
       "services": "Books, reading hall, digital library",
-      "note": "Demonstration hours only",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "note": "Demonstration hours only Verify current availability on the official CUJ website.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Hours/status illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1551,8 +1598,8 @@
       "nodeId": "n-cafeteria-entrance",
       "hours": "08:00–21:00",
       "services": "Breakfast, lunch, snacks, dinner",
-      "note": "Demonstration hours only",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "note": "Demonstration hours only Verify current availability on the official CUJ website.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Hours/status illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1563,8 +1610,8 @@
       "nodeId": "n-hostel-block-a",
       "hours": "Reception: 09:00–18:00",
       "services": "Student residence reception",
-      "note": "Demonstration hours only",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "note": "Demonstration hours only Verify current availability on the official CUJ website.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Hours/status illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1575,8 +1622,8 @@
       "nodeId": "n-medical-centre",
       "hours": "09:00–17:00",
       "services": "First aid and consultation",
-      "note": "Demonstration hours only",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "note": "Demonstration hours only Verify current availability on the official CUJ website.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Hours/status illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1587,8 +1634,8 @@
       "nodeId": "n-sports-ground",
       "hours": "06:00–20:00",
       "services": "Outdoor sports",
-      "note": "Demonstration hours only",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "note": "Demonstration hours only Verify current availability on the official CUJ website.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Hours/status illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1599,8 +1646,8 @@
       "nodeId": "n-washroom",
       "hours": "Open",
       "services": "Public washroom",
-      "note": "Demonstration status only",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "note": "Demonstration status only Verify current availability on the official CUJ website.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Hours/status illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1611,8 +1658,8 @@
       "nodeId": "n-accessible-washroom",
       "hours": "Open",
       "services": "Step-free accessible washroom",
-      "note": "Demonstration status only",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "note": "Demonstration status only Verify current availability on the official CUJ website.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Hours/status illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1623,8 +1670,8 @@
       "nodeId": "n-water-point",
       "hours": "Open",
       "services": "Drinking water",
-      "note": "Demonstration status only",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "note": "Demonstration status only Verify current availability on the official CUJ website.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Hours/status illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1635,8 +1682,8 @@
       "nodeId": "n-print-shop",
       "hours": "09:00–19:00",
       "services": "Printing and stationery",
-      "note": "Demonstration hours only",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "note": "Demonstration hours only Verify current availability on the official CUJ website.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Hours/status illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1647,8 +1694,8 @@
       "nodeId": "n-wifi-point",
       "hours": "Open",
       "services": "Public wireless network area",
-      "note": "Demonstration status only",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "note": "Demonstration status only Verify current availability on the official CUJ website.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Hours/status illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1659,8 +1706,8 @@
       "nodeId": "n-parking",
       "hours": "Open",
       "services": "Visitor vehicle parking",
-      "note": "Demonstration status only",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "note": "Demonstration status only Verify current availability on the official CUJ website.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Hours/status illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1671,8 +1718,8 @@
       "nodeId": "n-auditorium-entrance",
       "hours": "Event-dependent",
       "services": "Seminars and events",
-      "note": "Demonstration status only",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "note": "Demonstration status only Verify current availability on the official CUJ website.",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Hours/status illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     }
@@ -1689,10 +1736,10 @@
         "Academic mark sheets",
         "Passport-size photograph"
       ],
-      "process": "Collect the application form at the office, attach the listed documents and submit at the counter.",
-      "publicContact": "admission@example.edu.in",
-      "officialLink": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "process": "Collect the application form at the office, attach the listed documents and submit at the counter. Checklist and hours are synthetic examples, not CUJ rules.",
+      "publicContact": "registrar@cujammu.ac.in / 91-8082197957",
+      "officialLink": "https://www.cujammu.ac.in/en/ugadmissions/",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Process/checklist illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1706,10 +1753,10 @@
         "Student ID",
         "Completed application form"
       ],
-      "process": "Submit the request at the counter; collect the acknowledgement with your student ID.",
-      "publicContact": "registrar@example.edu.in",
-      "officialLink": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "process": "Submit the request at the counter; collect the acknowledgement with your student ID. Checklist and hours are synthetic examples, not CUJ rules.",
+      "publicContact": "registrar@cujammu.ac.in / 91-8082197957",
+      "officialLink": "https://www.cujammu.ac.in/en/officeRegistrar/",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Process/checklist illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1724,10 +1771,10 @@
         "Income certificate",
         "Bank passbook copy"
       ],
-      "process": "Submit documents during the published verification window; keep the acknowledgement receipt.",
-      "publicContact": "scholarship@example.edu.in",
-      "officialLink": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "process": "Submit documents during the published verification window; keep the acknowledgement receipt. Checklist and hours are synthetic examples, not CUJ rules.",
+      "publicContact": "registrar@cujammu.ac.in / 91-8082197957",
+      "officialLink": "https://www.cujammu.ac.in/en/officeStudentWelfare/",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Process/checklist illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1741,10 +1788,10 @@
         "Student ID",
         "Exam form receipt (if applicable)"
       ],
-      "process": "Enquire and submit exam-related requests at the examination counter.",
-      "publicContact": "exams@example.edu.in",
-      "officialLink": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "process": "Enquire and submit exam-related requests at the examination counter. Checklist and hours are synthetic examples, not CUJ rules.",
+      "publicContact": "registrar@cujammu.ac.in / 91-8082197957",
+      "officialLink": "https://www.cujammu.ac.in/en/controllerExams/",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Process/checklist illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1758,10 +1805,10 @@
         "Student ID",
         "Description of the issue"
       ],
-      "process": "Register your issue at the desk and quote the ticket number in follow-up.",
+      "process": "Register your issue at the desk and quote the ticket number in follow-up. Checklist and hours are synthetic examples, not CUJ rules.",
       "publicContact": "itsupport@example.edu.in",
-      "officialLink": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "officialLink": "https://www.cujammu.ac.in/en/itfacility/",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Process/checklist illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1775,10 +1822,10 @@
         "Student ID",
         "Relevant supporting document"
       ],
-      "process": "Submit a written request at the welfare counter.",
-      "publicContact": "welfare@example.edu.in",
-      "officialLink": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "process": "Submit a written request at the welfare counter. Checklist and hours are synthetic examples, not CUJ rules.",
+      "publicContact": "registrar@cujammu.ac.in / 91-8082197957",
+      "officialLink": "https://www.cujammu.ac.in/en/officeStudentWelfare/",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Process/checklist illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     }
@@ -1788,11 +1835,11 @@
       "id": "a-1",
       "title": "Campus Nav demonstration orientation",
       "category": "events",
-      "body": "Synthetic orientation for the demonstration campus. Do not treat as an official university notice.",
+      "body": "Synthetic orientation for the demonstration campus. Do not treat as an official university notice. Not an official CUJ notice; see the official notices page.",
       "expiresAt": null,
       "pinned": true,
       "departmentId": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Official notices index: https://www.cujammu.ac.in/en/viewAllNotifications/.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1800,11 +1847,11 @@
       "id": "a-2",
       "title": "Library closed for maintenance (demo)",
       "category": "maintenance",
-      "body": "Demonstration closure used to test notice filters and expiry.",
+      "body": "Demonstration closure used to test notice filters and expiry. Not an official CUJ notice; see the official notices page.",
       "expiresAt": "2026-12-15T00:00:00Z",
       "pinned": false,
       "departmentId": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Official notices index: https://www.cujammu.ac.in/en/viewAllNotifications/.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1812,11 +1859,11 @@
       "id": "a-3",
       "title": "Scholarship document verification window (demo)",
       "category": "scholarship",
-      "body": "Demonstration notice used to test procedure search.",
+      "body": "Demonstration notice used to test procedure search. Not an official CUJ notice; see the official notices page.",
       "expiresAt": "2026-12-20T00:00:00Z",
       "pinned": false,
       "departmentId": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Official notices index: https://www.cujammu.ac.in/en/viewAllNotifications/.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1824,11 +1871,11 @@
       "id": "a-4",
       "title": "Academic Block A elevator inspection (demo)",
       "category": "maintenance",
-      "body": "Demonstration notice used to test accessible-route warnings.",
+      "body": "Demonstration notice used to test accessible-route warnings. Not an official CUJ notice; see the official notices page.",
       "expiresAt": "2026-12-10T00:00:00Z",
       "pinned": false,
       "departmentId": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Official notices index: https://www.cujammu.ac.in/en/viewAllNotifications/.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1836,11 +1883,11 @@
       "id": "a-5",
       "title": "Guest lecture in the auditorium (demo)",
       "category": "academic",
-      "body": "Demonstration notice used to test event cross-linking.",
+      "body": "Demonstration notice used to test event cross-linking. Not an official CUJ notice; see the official notices page.",
       "expiresAt": "2026-12-05T00:00:00Z",
       "pinned": false,
       "departmentId": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Official notices index: https://www.cujammu.ac.in/en/viewAllNotifications/.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1848,11 +1895,11 @@
       "id": "a-6",
       "title": "Hostel reception hours update (demo)",
       "category": "hostel",
-      "body": "Demonstration notice used to test department filters.",
+      "body": "Demonstration notice used to test department filters. Not an official CUJ notice; see the official notices page.",
       "expiresAt": null,
       "pinned": false,
       "departmentId": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Official notices index: https://www.cujammu.ac.in/en/viewAllNotifications/.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     }
@@ -1864,10 +1911,10 @@
       "category": "orientation",
       "nodeId": "n-main-gate",
       "startsAt": "2026-12-05T09:30:00+05:30",
-      "description": "Demonstration campus tour",
+      "description": "Demonstration campus tour Demonstration event only, not published by CUJ.",
       "organizer": "CampusNav Demo Team",
       "registrationLink": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Event illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1877,10 +1924,10 @@
       "category": "seminar",
       "nodeId": "n-auditorium-entrance",
       "startsAt": "2026-12-07T11:00:00+05:30",
-      "description": "Demonstration academic event",
+      "description": "Demonstration academic event Demonstration event only, not published by CUJ.",
       "organizer": "Demonstration Department",
       "registrationLink": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Event illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1890,10 +1937,10 @@
       "category": "workshop",
       "nodeId": "n-acad-b-entrance",
       "startsAt": "2026-12-12T15:00:00+05:30",
-      "description": "Demonstration student event",
+      "description": "Demonstration student event Demonstration event only, not published by CUJ.",
       "organizer": "Demonstration Student Club",
       "registrationLink": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Event illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1903,10 +1950,10 @@
       "category": "sports",
       "nodeId": "n-sports-ground",
       "startsAt": "2026-12-18T08:00:00+05:30",
-      "description": "Demonstration sports event",
+      "description": "Demonstration sports event Demonstration event only, not published by CUJ.",
       "organizer": "Demonstration Sports Cell",
       "registrationLink": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Event illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     }
@@ -1920,7 +1967,7 @@
       "nodeId": "n-cse-office",
       "publishedOfficeHours": "10:00–12:00 (published demo hours)",
       "publicInstitutionalContact": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Faculty names are fictional examples.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -1932,7 +1979,7 @@
       "nodeId": "n-room-a101",
       "publishedOfficeHours": "12:00–14:00 (published demo hours)",
       "publicInstitutionalContact": null,
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Faculty names are fictional examples.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     }
@@ -1991,7 +2038,7 @@
         "office",
         "where"
       ],
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Reference text illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -2005,7 +2052,7 @@
         "documents",
         "submit"
       ],
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Reference text illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -2019,7 +2066,7 @@
         "certificate",
         "registrar"
       ],
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Reference text illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -2027,14 +2074,14 @@
       "id": "k-4",
       "title": "Library timings",
       "category": "facility",
-      "content": "The demonstration library hours are 08:00 to 20:00. These are synthetic values for testing only.",
+      "content": "Central Library is an official CUJ facility listed at https://www.cujammu.ac.in/en/library/. The library hours shown in this app (08:00-20:00) are synthetic demonstration values, not official timings.",
       "keywords": [
         "library",
         "open",
         "hours",
         "timings"
       ],
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Reference text illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -2048,7 +2095,7 @@
         "examination",
         "office"
       ],
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Reference text illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -2063,7 +2110,7 @@
         "elevator",
         "step-free"
       ],
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Reference text illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -2077,7 +2124,7 @@
         "computer science",
         "department"
       ],
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Reference text illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -2092,7 +2139,7 @@
         "food",
         "canteen"
       ],
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Reference text illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -2106,7 +2153,7 @@
         "seminar",
         "event"
       ],
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Reference text illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -2120,7 +2167,7 @@
         "internet",
         "network"
       ],
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Reference text illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -2134,7 +2181,7 @@
         "health",
         "doctor"
       ],
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Reference text illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -2148,7 +2195,7 @@
         "security",
         "help"
       ],
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Reference text illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -2162,7 +2209,7 @@
         "bus",
         "transport"
       ],
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Reference text illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -2176,7 +2223,7 @@
         "indoor",
         "position"
       ],
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Reference text illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
@@ -2184,271 +2231,319 @@
       "id": "k-15",
       "title": "Data sources",
       "category": "general",
-      "content": "All campus facts in this build come from a synthetic demonstration dataset. They are not university-published and must not be used for real administrative decisions.",
+      "content": "This CUJ-labelled build uses official public directory facts only for the university name, address, office/facility names, contacts and links. The map geometry, room placement, hours, notices and events are synthetic demonstration values and must not be used for real administrative decisions.",
       "keywords": [
         "source",
         "verification",
         "demo"
       ],
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Reference text illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
+    },
+    {
+      "id": "k-16",
+      "title": "CUJ location and establishment",
+      "category": "general",
+      "content": "Central University of Jammu is located at Bagla (Rahya Suchani), Samba, Jammu & Kashmir 181143. The university came into existence on 8 August 2011. Official sources: https://www.cujammu.ac.in/ and https://www.cujammu.ac.in/en/about/.",
+      "keywords": [
+        "central university of jammu",
+        "cuj",
+        "address",
+        "location",
+        "established"
+      ],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Official citations: https://www.cujammu.ac.in/; https://www.cujammu.ac.in/en/about/",
+      "verified": false,
+      "lastUpdated": "2026-11-30T00:00:00Z"
+    },
+    {
+      "id": "k-17",
+      "title": "Official CUJ contact",
+      "category": "administrative",
+      "content": "The official CUJ contact page lists registrar@cujammu.ac.in and 91-8082197957. See https://www.cujammu.ac.in/en/contactus/. This app does not send messages or place calls automatically.",
+      "keywords": [
+        "contact",
+        "registrar",
+        "email",
+        "phone",
+        "cuj"
+      ],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Official citation: https://www.cujammu.ac.in/en/contactus/",
+      "verified": false,
+      "lastUpdated": "2026-11-30T00:00:00Z"
+    },
+    {
+      "id": "k-18",
+      "title": "Official CUJ schools",
+      "category": "department",
+      "content": "The official CUJ website lists Schools of Basic and Applied Sciences, Business Studies, Education, Engineering, Humanities and Social Sciences, Knowledge Management Information and Media Studies, Languages, Life Sciences and National Security Studies. Source: https://www.cujammu.ac.in/. Room locations shown in this app are illustrative.",
+      "keywords": [
+        "school",
+        "department",
+        "engineering",
+        "languages",
+        "cuj"
+      ],
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Official citation: https://www.cujammu.ac.in/",
+      "verified": false,
+      "lastUpdated": "2026-11-30T00:00:00Z"
     }
   ],
   "qrLocations": [
     {
       "code": "CAMPUSNAV:DEMO:n-main-gate",
       "nodeId": "n-main-gate",
-      "label": "Main Gate",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Main Gate (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-east-gate",
       "nodeId": "n-east-gate",
-      "label": "East Gate",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ East Gate (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-sports-ground",
       "nodeId": "n-sports-ground",
-      "label": "Sports Ground Entrance",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Sports Ground Entrance (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-auditorium-entrance",
       "nodeId": "n-auditorium-entrance",
-      "label": "Auditorium Entrance",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Auditorium Entrance (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-auditorium-foyer",
       "nodeId": "n-auditorium-foyer",
-      "label": "Auditorium Foyer",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Auditorium Foyer (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-medical-centre",
       "nodeId": "n-medical-centre",
-      "label": "Medical Centre Entrance",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Medical Centre Entrance (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-hostel-gate",
       "nodeId": "n-hostel-gate",
-      "label": "Hostel Complex Gate",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Hostel Complex Gate (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-water-point",
       "nodeId": "n-water-point",
-      "label": "Drinking Water Point",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Drinking Water Point (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-washroom",
       "nodeId": "n-washroom",
-      "label": "Public Washroom",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Public Washroom (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-accessible-washroom",
       "nodeId": "n-accessible-washroom",
-      "label": "Accessible Washroom",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Accessible Washroom (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-print-shop",
       "nodeId": "n-print-shop",
-      "label": "Printing & Stationery",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Printing & Stationery (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-wifi-point",
       "nodeId": "n-wifi-point",
-      "label": "Public Wi-Fi Zone",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Public Wi-Fi Zone (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-admin-entrance",
       "nodeId": "n-admin-entrance",
-      "label": "Administrative Block Entrance",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Administrative Block Entrance (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-admin-lobby",
       "nodeId": "n-admin-lobby",
-      "label": "Administrative Block Lobby",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Administrative Block Lobby (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-registrar-office",
       "nodeId": "n-registrar-office",
-      "label": "Registrar Office",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Registrar Office (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-admission-office",
       "nodeId": "n-admission-office",
-      "label": "Admission Office",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Admission Office (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-scholarship-office",
       "nodeId": "n-scholarship-office",
-      "label": "Scholarship / Welfare Office",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Scholarship / Welfare Office (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-exam-office",
       "nodeId": "n-exam-office",
-      "label": "Examination Office",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Examination Office (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-acad-a-entrance",
       "nodeId": "n-acad-a-entrance",
-      "label": "Academic Block A Entrance",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Academic Block A Entrance (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-acad-a-lobby",
       "nodeId": "n-acad-a-lobby",
-      "label": "Academic Block A Lobby",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Academic Block A Lobby (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-room-a101",
       "nodeId": "n-room-a101",
-      "label": "Room A-101",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Room A-101 (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-room-a204",
       "nodeId": "n-room-a204",
-      "label": "Room A-204",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Room A-204 (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-acad-b-entrance",
       "nodeId": "n-acad-b-entrance",
-      "label": "Academic Block B Entrance",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Academic Block B Entrance (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-acad-b-lobby",
       "nodeId": "n-acad-b-lobby",
-      "label": "Academic Block B Lobby",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Academic Block B Lobby (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-room-b301",
       "nodeId": "n-room-b301",
-      "label": "Room B-301",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Room B-301 (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-cse-office",
       "nodeId": "n-cse-office",
-      "label": "CSE Department Office",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ CSE Department Office (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-it-support",
       "nodeId": "n-it-support",
-      "label": "IT Support Desk",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ IT Support Desk (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-library-entrance",
       "nodeId": "n-library-entrance",
-      "label": "Library Entrance",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Library Entrance (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-library-lobby",
       "nodeId": "n-library-lobby",
-      "label": "Library Lobby",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Library Lobby (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-library-reading",
       "nodeId": "n-library-reading",
-      "label": "Library Reading Hall",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Library Reading Hall (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-cafeteria-entrance",
       "nodeId": "n-cafeteria-entrance",
-      "label": "Cafeteria Entrance",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Cafeteria Entrance (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     },
     {
       "code": "CAMPUSNAV:DEMO:n-cafeteria-hall",
       "nodeId": "n-cafeteria-hall",
-      "label": "Cafeteria Hall",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "label": "CUJ Cafeteria Hall (demo QR)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). QR-to-node mapping illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     }
@@ -2460,7 +2555,7 @@
       "reason": "Demonstration closure to exercise alternative routing",
       "from": "2026-11-01T00:00:00Z",
       "to": "2026-12-31T00:00:00Z",
-      "source": "Synthetic CampusNav demonstration dataset (not university-published)",
+      "source": "Synthetic CampusNav demonstration dataset; CUJ name, address and office/facility names: official public directory (https://www.cujammu.ac.in/). Navigation geometry, room placement, hours, notices and events are synthetic demonstration values (not university-published). Closure illustrative.",
       "verified": false,
       "lastUpdated": "2026-11-29T00:00:00Z"
     }
